@@ -1,5 +1,5 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
-import { Shield, Eye, Lock, Database, UserRights, Cookie, Globe, AlertCircle } from 'lucide-react'
+import { Shield, Eye, Lock, Database, ShieldCheck, Cookie, Globe, AlertCircle } from 'lucide-react'
 
 export default function PrivacyPolicyPage() {
   const lastUpdated = "15 Desember 2024"
@@ -72,7 +72,7 @@ export default function PrivacyPolicyPage() {
       ]
     },
     {
-      icon: UserRights,
+      icon: ShieldCheck,
       title: "Hak-Hak Anda (GDPR)",
       content: [
         {

@@ -61,7 +61,7 @@ export default function PortfolioPage() {
       id: 3,
       title: 'Coastal Highway Project',
       category: 'Infrastruktur',
-      icon: Blueprint,
+      icon: FileText,
       description: 'Pembangunan jalan tol pantai sepanjang 45 km dengan 5 interchange dan 12 jembatan.',
       longDescription: 'Proyek infrastruktur strategis untuk menghubungkan kawasan industri dengan pelabuhan utama.',
       location: 'Jawa Barat',

@@ -1,6 +1,6 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
-import { Users, Target, Eye, Award, Certificate, Building, TrendingUp, Handshake } from 'lucide-react'
+import { Users, Target, Eye, Award, Building, TrendingUp, Handshake } from 'lucide-react'
 
 export default function AboutPage() {
   const timeline = [
@@ -314,7 +314,7 @@ export default function AboutPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16 scroll-animate">
             <div className="flex items-center justify-center space-x-4 mb-6">
-              <Certificate className="w-8 h-8 text-accent" />
+              <Award className="w-8 h-8 text-accent" />
               <h2 className="text-3xl md:text-4xl font-bold text-foreground">Sertifikasi & Legalitas</h2>
             </div>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
